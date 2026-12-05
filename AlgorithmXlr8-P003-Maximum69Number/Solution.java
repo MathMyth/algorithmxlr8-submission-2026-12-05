@@ -8,16 +8,7 @@ public class Main {
         // Write your solution here.
         // Print the maximum number after changing at most one digit 6 to 9.
 
-        char[] arr = num.toCharArray();
-
-        for(int i = 0; i < arr.length; i++){
-            if(arr[i] == '6'){
-                arr[i] = '9';
-                break;
-            }
-        }
-
-        String result = new String(arr);
+        String result = num.replaceFirst("6", "9");
         System.out.print(result);
     }
 }
