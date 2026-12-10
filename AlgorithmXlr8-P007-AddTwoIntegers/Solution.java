@@ -1,0 +1,13 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        long num1 = sc.nextLong();
+        long num2 = sc.nextLong();
+
+        // Write your solution here.
+        // Print the sum of num1 and num2.
+        System.out.print(num1 + num2);
+    }
+}
